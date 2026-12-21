@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Account &amp; Data — Welcome to Littleville</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #18131f;
+      --card: #241d2e;
+      --border: #3d314f;
+      --text: #f3eef9;
+      --muted: #b9adc9;
+      --accent: #e58eb3;
+      --accent-dark: #352136;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.55rem; line-height: 1.25; color: var(--accent); }
+    .meta { margin: 0 0 22px; font-size: 0.92rem; color: var(--muted); }
+    h2 { margin: 26px 0 10px; font-size: 1.12rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--text); font-size: 0.98rem; }
+    ul, ol { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 8px; }
+    .callout { background: var(--accent-dark); border: 1px solid #6b4363; border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+    a { color: var(--accent); word-break: break-word; }
+    footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Delete Your Account &amp; Data</h1>
+    <p class="meta">
+      <strong>App:</strong> Welcome to Littleville<br>
+      <strong>Developer:</strong> Sean Maclean<br>
+      <strong>Contact:</strong> <a href="mailto:seanmacleanenterprises@gmail.com">seanmacleanenterprises@gmail.com</a><br>
+      <strong>Last Updated:</strong> December 21, 2026
+    </p>
+
+    <p>
+      You can permanently delete your <strong>Welcome to Littleville</strong> account data and cloud saves at any time—either directly inside the app or by emailing us (no app reinstall required).
+    </p>
+
+    <h2>Option 1: Request Deletion Without the App (Email)</h2>
+    <div class="callout">
+      <ol>
+        <li>Send an email to <a href="mailto:seanmacleanenterprises@gmail.com?subject=Welcome%20to%20Littleville%20-%20Account%20%26%20Data%20Deletion%20Request">seanmacleanenterprises@gmail.com</a> from the <strong>Google account email address</strong> you used to sign in to the game.</li>
+        <li>Use the subject line: <strong>Welcome to Littleville – Account &amp; Data Deletion Request</strong>.</li>
+        <li>We will verify your request and permanently delete your cloud save data, user profile record, and authentication record within <strong>30 days</strong> (usually much sooner), then reply to confirm completion.</li>
+      </ol>
+    </div>
+
+    <h2>Option 2: Delete Immediately In the App</h2>
+    <ol>
+      <li>Open <strong>Welcome to Littleville</strong>.</li>
+      <li>On the <strong>Title Screen</strong>, tap <strong>DELETE DATA</strong> and confirm.</li>
+      <li><strong>Google Sign-In mode:</strong> Immediately removes all Cloud Firestore save slots, your user profile record, and local device saves, then signs you out.</li>
+      <li><strong>Guest mode:</strong> Immediately clears all local saves stored on your device. (Guest mode stores no data on our servers.)</li>
+    </ol>
+
+    <h2>What Data Is Deleted</h2>
+    <ul>
+      <li>Your Google Sign-In link inside Firebase Authentication (unique user ID, display name, and sign-in email reference) when completing an email deletion request.</li>
+      <li>Your user profile record in Cloud Firestore.</li>
+      <li>All game save slots stored in Cloud Firestore (chapter progress, selected character, outfits/accessories, heart &amp; rapport meters, current town location, virtual in-game cash, inventory, and completed chapters).</li>
+      <li>Local saves stored on your device (when deleted in-app or by uninstalling the app).</li>
+    </ul>
+
+    <h2>What Data Is Retained</h2>
+    <p>
+      We do <strong>not</strong> sell data, serve ads, or use third-party analytics. After deletion is completed, we do not retain your game saves or account profile data. Minimal email correspondence from your deletion request may be kept briefly solely to verify and record that your request was fulfilled.
+    </p>
+
+    <footer>
+      Questions? Contact <a href="mailto:seanmacleanenterprises@gmail.com">seanmacleanenterprises@gmail.com</a>.
+    </footer>
+  </main>
+</body>
+</html>
